@@ -8,3 +8,5 @@ Ce qu'il est prévu en développement dans le cadre de la v2 :
 * accueil sur une interface nationale unique puis redirection vers les focus régionaux existants (Bourgogne Franche Comté, Centre Val de Loire, Bretagne)
 * prise en compte de l'accessibilité du site
 
+
+# PSC-V2 #1 (06/10/2025)
