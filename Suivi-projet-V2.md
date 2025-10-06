@@ -11,3 +11,21 @@ Ce qu'il est prévu en développement dans le cadre de la v2 :
 
 # PSC-V2 #1 (06/10/2025)
 Présentation de Léo Arurault - Numih
+* developpeurs sur le projet : @leo à 100% en collaboration avec @emmanuel
+* discussion sur librarie graphique : Plotly.js vs echarts (celle de superset) => choix de Plotly js pour ne pas perturber les utilisateurs
+* librairie de composant : Prinevue
+* options pour choisir des themes colorés
+* rapport d'erreurs d'importation : rapport brut à implémenter ensemble
+
+**Point sur les devs **
+* URL : https://focus.arnia.do4c.sib.fr/
+* données implémentées = historiques json de 2020 à 2025 (pour le moment uniquement Mégalis)
+* à vérifier : comment se passe les modifications de marchés (doublons?) avec les pbs d'identifiants uniques
+* appel à API Entreprise (depuis data.gouv) OK
+
+Actions à suivre et planning
+* Mettre Léo sur le Tchap
+* au fil de l'eau : les parties developpées seront fournies et l'équipe projet pourra regarder, faire des issues et/ou valider
+* équipe projet ARNia, RECIA, Mégalis + utilisateurs de l'atelier UX design (à raccrocher très vite à la démarche)
+
+
