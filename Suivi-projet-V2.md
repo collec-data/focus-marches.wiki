@@ -10,3 +10,4 @@ Ce qu'il est prévu en développement dans le cadre de la v2 :
 
 
 # PSC-V2 #1 (06/10/2025)
+Présentation de Léo Arurault - Numih
