@@ -11,11 +11,12 @@ Ce qu'il est prévu en développement dans le cadre de la v2 :
 
 # PSC-V2 #1 (06/10/2025)
 Présentation de Léo Arurault - Numih
+
 **Infos : **
-* developpeurs sur le projet : @leo à 100% en collaboration avec @emmanuel
+* developpeurs sur le projet : @LeoArurault à 100% en collaboration avec @emmanuel
 * discussion sur librarie graphique : Plotly.js vs echarts (celle de superset) => choix de Plotly js pour ne pas perturber les utilisateurs
-* librairie de composant : Prinevue
-* options pour choisir des themes colorés
+* librairie de composant : Primevue
+* options pour choisir des thèmes colorés
 * rapport d'erreurs d'importation : rapport brut à implémenter ensemble
 
 **Point sur les devs:**
